@@ -264,7 +264,12 @@ export const PRODUCTS: Product[] = [
       "Lightweight, breathable all-day Bangladeshi climate comfort",
       "Colorfast yarn-dyed finish — dry clean recommended",
     ],
-    images: makeGallery("Dhakai Jamdani Festive Sharee"),
+    images: [
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797665015/izuk7algzqdpbsaeelmv.jpg', label: `dhakai jamdani festive sharee — Front View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797665015/izuk7algzqdpbsaeelmv.jpg', label: `dhakai jamdani festive sharee — Side View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797665015/izuk7algzqdpbsaeelmv.jpg', label: `dhakai jamdani festive sharee — Back View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797665015/izuk7algzqdpbsaeelmv.jpg', label: `dhakai jamdani festive sharee — Fabric Close-Up` },
+    ],
     colors: [
       { name: "Crimson Red", hex: "#dc143c" },
       { name: "Royal Maroon", hex: "#7b1228" },
@@ -312,7 +317,12 @@ export const PRODUCTS: Product[] = [
       "Hand-knotted pallu tassels",
       "Easy-pleat drape for everyday and office wear",
     ],
-    images: makeGallery("Tangail Tant Cotton Sharee"),
+    images: [
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797665194/vp9ooe6g3oe8bdt1pklh.jpg', label: `royal crimson punjabi — Front View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797665194/vp9ooe6g3oe8bdt1pklh.jpg', label: `royal crimson punjabi — Side View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797665194/vp9ooe6g3oe8bdt1pklh.jpg', label: `royal crimson punjabi — Back View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797665194/vp9ooe6g3oe8bdt1pklh.jpg', label: `royal crimson punjabi — Fabric Close-Up` },
+    ],
     colors: [
       { name: "Crimson & Ivory", hex: "#dc143c" },
       { name: "Emerald Green", hex: "#1b6b4a" },
@@ -363,7 +373,12 @@ export const PRODUCTS: Product[] = [
       "Premium metallic snap button closure",
       "Side-seam pockets & reinforced stitch seams",
     ],
-    images: makeGallery("Premium White VIP Punjabi"),
+    images: [
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797664056/cezdvsv9wj4olkp9c33p.jpg', label: `premium punjabi — Front View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797664115/l51j7h7z47wz1074u12d.jpg', label: `premium punjabi — Side View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797664157/w1u34b9n3qrc35w4o3k7.jpg', label: `premium punjabi — Back View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797664186/y7d8y566z365w4m1689e.jpg', label: `premium punjabi — Fabric Close-Up` },
+    ],
     colors: [
       { name: "Ivory White", hex: "#f8f7f3" },
       { name: "Crimson Accent", hex: "#dc143c" },
@@ -412,7 +427,12 @@ export const PRODUCTS: Product[] = [
       "Rich crimson colorfast dye",
       "Reinforced side slits for easy movement",
     ],
-    images: makeGallery("Royal Crimson Karchupi Punjabi"),
+    images: [
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797664655/dnxqsu30alfydgcbpywu.jpg', label: `royal crimson punjabi — Front View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797664655/dnxqsu30alfydgcbpywu.jpg', label: `royal crimson punjabi — Side View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797664655/dnxqsu30alfydgcbpywu.jpg', label: `royal crimson punjabi — Back View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797664655/dnxqsu30alfydgcbpywu.jpg', label: `royal crimson punjabi — Fabric Close-Up` },
+    ],
     colors: [
       { name: "Crimson Red", hex: "#dc143c" },
       { name: "Deep Navy", hex: "#1b2845" },
@@ -505,7 +525,12 @@ export const PRODUCTS: Product[] = [
       "Soft breathable Swiss lawn fabric",
       "Intricate neckline & daman resham embroidery",
     ],
-    images: makeGallery("Crimson Embroidered 3-Piece Kameez"),
+    images: [
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797665747/ue1uf0ntkozhbhvlbjjp.jpg', label: `royal crimson punjabi — Front View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797665747/ue1uf0ntkozhbhvlbjjp.jpg', label: `royal crimson punjabi — Side View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797665747/ue1uf0ntkozhbhvlbjjp.jpg', label: `royal crimson punjabi — Back View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797665747/ue1uf0ntkozhbhvlbjjp.jpg', label: `royal crimson punjabi — Fabric Close-Up` },
+    ],
     colors: [
       { name: "Crimson Rose", hex: "#dc143c" },
       { name: "Teal Emerald", hex: "#146c60" },
@@ -550,7 +575,12 @@ export const PRODUCTS: Product[] = [
       "Soft breathable cotton lining attached",
       "Includes matching trouser and cotton dupatta",
     ],
-    images: makeGallery("Ivory Chikankari Kameez"),
+    images: [
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797665914/yodcii6ojquogc1vmnod.jpg', label: `royal crimson punjabi — Front View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797665914/yodcii6ojquogc1vmnod.jpg', label: `royal crimson punjabi — Side View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797665914/yodcii6ojquogc1vmnod.jpg', label: `royal crimson punjabi — Back View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797665914/yodcii6ojquogc1vmnod.jpg', label: `royal crimson punjabi — Fabric Close-Up` },
+    ],
     colors: [
       { name: "Ivory Cream", hex: "#f4efe6" },
       { name: "Crimson Red", hex: "#dc143c" },
@@ -595,7 +625,13 @@ export const PRODUCTS: Product[] = [
       "Matching chiffon hijab included",
       "Modest full-coverage flare with discreet pockets",
     ],
-    images: makeGallery("Karchupi Lace Korean Abaya"),
+    images: [
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797494499/np110iweb8xkeqmrezv0.jpg', label: `royal crimson punjabi — Front View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797494499/np110iweb8xkeqmrezv0.jpg', label: `royal crimson punjabi — Side View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797494499/np110iweb8xkeqmrezv0.jpg', label: `royal crimson punjabi — Back View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797494499/np110iweb8xkeqmrezv0.jpg', label: `royal crimson punjabi — Fabric Close-Up` },
+    ],
+
     colors: [
       { name: "Jet Black", hex: "#14161f" },
       { name: "Wine Crimson", hex: "#9b1132" },
@@ -640,7 +676,12 @@ export const PRODUCTS: Product[] = [
       "Concealed front snap buttons + belt",
       "Includes matching shayla hijab",
     ],
-    images: makeGallery("Dubai Nida Pleated Abaya"),
+    images: [
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797494499/np110iweb8xkeqmrezv0.jpg', label: `royal crimson punjabi — Front View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797494499/np110iweb8xkeqmrezv0.jpg', label: `royal crimson punjabi — Side View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797494499/np110iweb8xkeqmrezv0.jpg', label: `royal crimson punjabi — Back View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797494499/np110iweb8xkeqmrezv0.jpg', label: `royal crimson punjabi — Fabric Close-Up` },
+    ],
     colors: [
       { name: "Obsidian Black", hex: "#11131a" },
       { name: "Deep Plum", hex: "#541932" },
@@ -684,7 +725,13 @@ export const PRODUCTS: Product[] = [
       "Attached designer floral koti outer",
       "Matching scarf/hijab included",
     ],
-    images: makeGallery("Attached Koti Print Borkha"),
+    images: [
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797494594/xvmjwrcvopbutosqbxtw.jpg', label: `Attached Koti Print Borkha — Front View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797494594/w810d531z27z0j3r38y6.jpg', label: `Attached Koti Print Borkha — Side View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797494616/cpr8e1v2v9q7j2lrtpzl.jpg', label: `Attached Koti Print Borkha — Back View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797494648/q4u6r8x2w5y3z7v1p0o.jpg', label: `Attached Koti Print Borkha — Fabric Close-Up` },
+    ],
+
     colors: [
       { name: "Crimson Koti", hex: "#dc143c" },
       { name: "Saffron Mustard", hex: "#d68a27" },
@@ -726,7 +773,12 @@ export const PRODUCTS: Product[] = [
       "Wudu-friendly elastic wrist cuffs",
       "Opaque, non-transparent drape",
     ],
-    images: makeGallery("Classic Matte Layered Borkha"),
+    images: [
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797668163/ycj24s3yp3evil6nl0n1.jpg', label: `Classic Matte Layered Borkha — Front View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797668163/ycj24s3yp3evil6nl0n1.jpg', label: `Classic Matte Layered Borkha — Side View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797668163/ycj24s3yp3evil6nl0n1.jpg', label: `Classic Matte Layered Borkha — Back View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797668163/ycj24s3yp3evil6nl0n1.jpg', label: `Classic Matte Layered Borkha — Fabric Close-Up` },
+    ],
     colors: [
       { name: "Midnight Black", hex: "#151722" },
       { name: "Burgundy", hex: "#7d1730" },
@@ -769,7 +821,13 @@ export const PRODUCTS: Product[] = [
       "Two deep side pockets (one zippered)",
       "Elastic waist with braided drawstring",
     ],
-    images: makeGallery("Semi-Narrow Steez Payjama"),
+    images: [
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797494747/cff5lk4nrbrkmmgjcgic.jpg', label: `royal crimson punjabi — Front View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797494747/cff5lk4nrbrkmmgjcgic.jpg', label: `royal crimson punjabi — Side View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797494747/cff5lk4nrbrkmmgjcgic.jpg', label: `royal crimson punjabi — Back View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797494747/cff5lk4nrbrkmmgjcgic.jpg', label: `royal crimson punjabi — Fabric Close-Up` },
+    ],
+
     colors: [
       { name: "Pure White", hex: "#f6f6f4" },
       { name: "Off-White Cream", hex: "#ece6d8" },
@@ -809,7 +867,12 @@ export const PRODUCTS: Product[] = [
       "100% cool combed poplin cotton",
       "Reinforced gusset for unrestricted sitting comfort",
     ],
-    images: makeGallery("Aligarh Straight Cotton Payjama"),
+    images: [
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1781334438/rzohd6dic0kwov8o62l1.jpg', label: `royal crimson punjabi — Front View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1781334438/rzohd6dic0kwov8o62l1.jpg', label: `royal crimson punjabi — Side View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1781334438/rzohd6dic0kwov8o62l1.jpg', label: `royal crimson punjabi — Back View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1781334438/rzohd6dic0kwov8o62l1.jpg', label: `royal crimson punjabi — Fabric Close-Up` },
+    ],
     colors: [
       { name: "Crisp White", hex: "#ffffff" },
       { name: "Ivory", hex: "#f3efe4" },
@@ -853,7 +916,13 @@ export const PRODUCTS: Product[] = [
       "Inner shirt-grip waistband tape",
       "YKK brass zipper & reinforced belt loops",
     ],
-    images: makeGallery("Executive Stretch Formal Pant"),
+    images: [
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797494887/jzxehpucqj9bbzngec46.jpg', label: `royal crimson punjabi — Front View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797494887/jzxehpucqj9bbzngec46.jpg', label: `royal crimson punjabi — Side View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797494887/jzxehpucqj9bbzngec46.jpg', label: `royal crimson punjabi — Back View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797494887/jzxehpucqj9bbzngec46.jpg', label: `royal crimson punjabi — Fabric Close-Up` },
+    ],
+
     colors: [
       { name: "Charcoal Grey", hex: "#3c404b" },
       { name: "Midnight Black", hex: "#181b29" },
@@ -892,7 +961,12 @@ export const PRODUCTS: Product[] = [
       "Colorfast enzyme-washed gabardine",
       "Buttoned rear welt pockets",
     ],
-    images: makeGallery("Slim-Fit Gabardine Trouser"),
+    images: [
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797666815/i4egcnmxoo2pvyia9sjs.jpg', label: `royal crimson punjabi — Front View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797666815/i4egcnmxoo2pvyia9sjs.jpg', label: `royal crimson punjabi — Side View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797666815/i4egcnmxoo2pvyia9sjs.jpg', label: `royal crimson punjabi — Back View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797666815/i4egcnmxoo2pvyia9sjs.jpg', label: `royal crimson punjabi — Fabric Close-Up` },
+    ],
     colors: [
       { name: "Khaki Stone", hex: "#c3b091" },
       { name: "Deep Navy", hex: "#1c2841" },
@@ -937,7 +1011,12 @@ export const PRODUCTS: Product[] = [
       "Single-needle side seams & pearlescent buttons",
       "Easy-iron anti-crease finish",
     ],
-    images: makeGallery("Crisp Oxford Formal Shirt"),
+    images: [
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797494995/cx35tubbpvzjiksctljk.jpg', label: `royal crimson punjabi — Front View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797494995/cx35tubbpvzjiksctljk.jpg', label: `royal crimson punjabi — Side View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797494995/cx35tubbpvzjiksctljk.jpg', label: `royal crimson punjabi — Back View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797494995/cx35tubbpvzjiksctljk.jpg', label: `royal crimson punjabi — Fabric Close-Up` },
+    ],
     colors: [
       { name: "Sky Blue", hex: "#7da8d6" },
       { name: "Crisp White", hex: "#ffffff" },
@@ -976,7 +1055,12 @@ export const PRODUCTS: Product[] = [
       "Cool cotton-linen summer blend",
       "Convertible sleeve-tab cuffs",
     ],
-    images: makeGallery("Mandarin Cotton-Linen Shirt"),
+    images: [
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797667082/iqjkpavgxywncuhectv5.jpg', label: `royal crimson punjabi — Front View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797667082/iqjkpavgxywncuhectv5.jpg', label: `royal crimson punjabi — Side View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797667082/iqjkpavgxywncuhectv5.jpg', label: `royal crimson punjabi — Back View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797667082/iqjkpavgxywncuhectv5.jpg', label: `royal crimson punjabi — Fabric Close-Up` },
+    ],
     colors: [
       { name: "Crimson Rust", hex: "#dc143c" },
       { name: "Olive Green", hex: "#4a5d42" },
@@ -1021,7 +1105,12 @@ export const PRODUCTS: Product[] = [
       "Anti-curl double-knit ribbed collar",
       "Two-button reinforced placket",
     ],
-    images: makeGallery("Signature Pique Polo"),
+    images: [
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797495076/lirkc8mw0vahxykz8uk4.jpg', label: `royal crimson punjabi — Front View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797495076/lirkc8mw0vahxykz8uk4.jpg', label: `royal crimson punjabi — Side View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797495076/lirkc8mw0vahxykz8uk4.jpg', label: `royal crimson punjabi — Back View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797495076/lirkc8mw0vahxykz8uk4.jpg', label: `royal crimson punjabi — Fabric Close-Up` },
+    ],
     colors: [
       { name: "Crimson Red", hex: "#dc143c" },
       { name: "Navy Blue", hex: "#1c2841" },
@@ -1061,7 +1150,12 @@ export const PRODUCTS: Product[] = [
       "Anti-pilling mercerized cotton",
       "Concealed luxury button placket",
     ],
-    images: makeGallery("Mercerized Executive Polo"),
+    images: [
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797667497/oqkusdlttpu8du3exfxc.jpg', label: `royal crimson punjabi — Front View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797667497/oqkusdlttpu8du3exfxc.jpg', label: `royal crimson punjabi — Side View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797667497/oqkusdlttpu8du3exfxc.jpg', label: `royal crimson punjabi — Back View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797667497/oqkusdlttpu8du3exfxc.jpg', label: `royal crimson punjabi — Fabric Close-Up` },
+    ] ,
     colors: [
       { name: "Charcoal", hex: "#2f333f" },
       { name: "Crimson", hex: "#dc143c" },
@@ -1106,7 +1200,12 @@ export const PRODUCTS: Product[] = [
       "1-inch high-density ribbed neck collar",
       "Pre-shrunk bio-washed soft finish",
     ],
-    images: makeGallery("Heavyweight Drop-Shoulder T-Shirt"),
+    images: [
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797495160/glu0jjlw9vyrmglyjww6.jpg', label: `royal crimson punjabi — Front View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797495160/glu0jjlw9vyrmglyjww6.jpg', label: `royal crimson punjabi — Side View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797495160/glu0jjlw9vyrmglyjww6.jpg', label: `royal crimson punjabi — Back View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1797495160/glu0jjlw9vyrmglyjww6.jpg', label: `royal crimson punjabi — Fabric Close-Up` },
+    ] ,
     colors: [
       { name: "Crimson Red", hex: "#dc143c" },
       { name: "Pitch Black", hex: "#14161f" },
@@ -1151,7 +1250,12 @@ export const PRODUCTS: Product[] = [
       "Lightweight 180 GSM breathable cotton",
       "Tagless soft neck print",
     ],
-    images: makeGallery("Essential Crewneck T-Shirt"),
+    images: [
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1784011875/ibrahim%20rabbi_16076984420651708.jpg', label: `royal crimson punjabi — Front View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1784011875/ibrahim%20rabbi_16076984420651708.jpg', label: `royal crimson punjabi — Side View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1784011875/ibrahim%20rabbi_16076984420651708.jpg', label: `royal crimson punjabi — Back View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1784011875/ibrahim%20rabbi_16076984420651708.jpg', label: `royal crimson punjabi — Fabric Close-Up` },
+    ] ,
     colors: [
       { name: "Black", hex: "#181b29" },
       { name: "Crimson", hex: "#dc143c" },
@@ -1192,7 +1296,12 @@ export const PRODUCTS: Product[] = [
       "230 GSM heavy vintage jersey",
       "Unique acid-wash textured finish",
     ],
-    images: makeGallery("Acid-Wash Vintage T-Shirt"),
+    images: [
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1781003371/s3pqanuji5wfstqrsos7.jpg', label: `royal crimson punjabi — Front View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1781003371/s3pqanuji5wfstqrsos7.jpg', label: `royal crimson punjabi — Side View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1781003371/s3pqanuji5wfstqrsos7.jpg', label: `royal crimson punjabi — Back View` },
+      { url: 'https://res.cloudinary.com/dymnrefpr/image/upload/v1781003371/s3pqanuji5wfstqrsos7.jpg', label: `royal crimson punjabi — Fabric Close-Up` },
+    ] ,
     colors: [
       { name: "Washed Charcoal", hex: "#353844" },
       { name: "Washed Crimson", hex: "#a81d38" },

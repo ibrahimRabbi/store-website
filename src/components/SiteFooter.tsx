@@ -27,23 +27,22 @@ export default function SiteFooter() {
               <p className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-[#dc143c] shrink-0 mt-0.5" />
                 <span>
-                  Sha Ali Shopping Complex, 2nd Building, 1st Floor, Shop No-15, Mirpur 1, Dhaka
-                  1216.
+                 31/1 Sharif Complex, 5th Floor, Purana Paltan, Dhaka 1000, Bangladesh.
                 </span>
               </p>
               <p className="flex items-center gap-2.5">
                 <Phone className="w-4 h-4 text-[#dc143c] shrink-0" />
                 <a href="tel:+8801767494400" className="hover:text-[#dc143c] transition-colors">
-                  +880 1767-494400
+                  +880 1711-006214
                 </a>
               </p>
               <p className="flex items-center gap-2.5">
                 <Mail className="w-4 h-4 text-[#dc143c] shrink-0" />
                 <a
-                  href="mailto:info@yesfashionsbd.com"
+                  href="contact@banglaraloit.com"
                   className="hover:text-[#dc143c] transition-colors"
                 >
-                  info@yesfashionsbd.com
+                  contact@banglaraloit.com
                 </a>
               </p>
             </div>
@@ -133,8 +132,8 @@ export default function SiteFooter() {
       {/* Bottom Bar */}
       <div className="border-t border-white/10">
         <div className="max-w-[1400px] mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-[12.5px] text-white/65">
-          <p>© {new Date().getFullYear()} YesFashionsBD — All Rights Reserved.</p>
-          <p>Bangladeshi Clothing Showcase • Primary Brand Theme #dc143c</p>
+          <p>© 2026 Banglar Alo IT — All Rights Reserved.</p>
+          <p>Bangladeshi Clothing Brand • Primary Brand Theme #dc143c</p>
         </div>
       </div>
     </footer>

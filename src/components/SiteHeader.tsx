@@ -18,8 +18,8 @@ import { useCart } from "@/context/CartContext";
 
 const ANNOUNCEMENTS = [
   "Cash on Delivery Across Bangladesh • Pay When You Receive",
-  "Shop Open Daily: 11AM – 8PM • Mirpur-1, Dhaka",
-  "Free Nationwide Delivery on Orders Over ৳4,000",
+  "Shop Open Daily: 11AM – 8PM • Gulshan-1, Dhaka",
+  "Free Nationwide Delivery on Orders Over ৳5,000",
 ];
 
 export default function SiteHeader() {
@@ -111,7 +111,7 @@ export default function SiteHeader() {
               className="inline-flex items-center gap-1.5 font-medium text-[#181b29] hover:text-[#dc143c] transition-colors"
             >
               <Phone className="w-4 h-4 text-[#dc143c]" />
-              <span>01767-494400</span>
+              <span>+880 1711-006214</span>
             </a>
           </div>
         </div>
