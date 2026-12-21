@@ -1,5 +1,4 @@
-export const PRODUCT_IMAGE_URL =
-  "https://res.cloudinary.com/dymnrefpr/image/upload/v1797487624/uprcmro2xd0i9alkeont.webp";
+export const PRODUCT_IMAGE_URL = "https://res.cloudinary.com/dymnrefpr/image/upload/v1797487624/uprcmro2xd0i9alkeont.webp";
 
 export interface Category {
   slug: string;
