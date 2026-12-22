@@ -34,31 +34,24 @@ export default function ProductCard({ product }: ProductCardProps) {
   }
 
   return (
-    <article className="group flex flex-col h-full bg-white rounded-[14px] border border-[#e7e9ef] overflow-hidden transition-all duration-250 hover:shadow-[0_14px_34px_rgba(24,27,41,0.10)] hover:border-[#dc143c]/30">
-      {/* 4/3 Product Image Frame matching user requirement & YesFashionsBD card */}
-      <Link
-        href={`/product/${product.slug}`}
-        className="relative block aspect-[4/3] bg-[#f1f2f5] overflow-hidden"
-      >
+    <article className="group flex h-full min-w-0 flex-col overflow-hidden rounded-xl sm:rounded-[14px] border border-[#e7e9ef] bg-white transition-all hover:border-[#dc143c]/30 hover:shadow-[0_14px_34px_rgba(24,27,41,0.10)]">
+      <Link href={`/product/${product.slug}`} className="relative block aspect-[4/3] overflow-hidden bg-[#f1f2f5]">
         <img
           src={product.images[0]?.url}
           alt={product.title}
-          className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+          className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
           loading="lazy"
         />
-
-        {/* Subtle secondary hover image sheen */}
         <img
           src={product.images[1]?.url ?? product.images[0]?.url}
-          alt={`${product.title} detail`}
-          className="hidden sm:block absolute inset-0 w-full h-full object-cover opacity-0 scale-105 transition-all duration-500 group-hover:opacity-100 group-hover:scale-100"
+          alt=""
+          className="hidden sm:block absolute inset-0 h-full w-full scale-105 object-cover opacity-0 transition-all duration-500 group-hover:scale-100 group-hover:opacity-100"
           loading="lazy"
         />
 
-        {/* Top-left discount or New badge */}
         {product.badge && (
           <span
-            className={`absolute top-2.5 left-2.5 px-2.5 py-1 rounded-[7px] text-[12px] font-bold leading-none shadow-xs ${
+            className={`absolute left-1.5 top-1.5 sm:left-2.5 sm:top-2.5 rounded-md px-1.5 py-1 sm:px-2.5 text-[10px] sm:text-[12px] font-bold leading-none ${
               product.badge === "New"
                 ? "bg-white text-[#181b29]"
                 : product.badge === "Best Seller"
@@ -70,77 +63,58 @@ export default function ProductCard({ product }: ProductCardProps) {
           </span>
         )}
 
-        {/* Top-right category tag */}
-        <span className="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-md bg-white/90 backdrop-blur-xs text-[11px] font-semibold text-[#181b29]">
+        {/* Hidden on phones, where it would collide with the badge */}
+        <span className="hidden sm:block absolute right-2.5 top-2.5 max-w-[50%] truncate rounded-md bg-white/90 px-2 py-0.5 text-[11px] font-semibold text-[#181b29] backdrop-blur-xs">
           {product.categoryName}
         </span>
       </Link>
 
-      {/* Card Body */}
-      <div className="flex flex-col flex-1 gap-2.5 p-3.5">
-        <h3 className="text-[14.5px] sm:text-[15px] font-semibold leading-[1.38] text-[#181b29] line-clamp-2 min-h-[2.76em]">
-          <Link
-            href={`/product/${product.slug}`}
-            className="hover:text-[#dc143c] transition-colors"
-          >
+      <div className="flex flex-1 flex-col gap-1.5 p-2.5 sm:gap-2.5 sm:p-3.5">
+        <h3 className="min-h-[2.76em] line-clamp-2 break-words text-[13px] sm:text-[15px] font-semibold leading-[1.38] text-[#181b29]">
+          <Link href={`/product/${product.slug}`} className="transition-colors hover:text-[#dc143c]">
             {product.title}
           </Link>
         </h3>
 
-        {/* Color dots preview */}
-        <div className="flex items-center justify-between gap-2">
-          <div className="flex items-center gap-1.5">
+        <div className="flex items-center justify-between gap-1.5">
+          <div className="flex items-center gap-1 sm:gap-1.5">
             {product.colors.slice(0, 4).map((c) => (
               <span
                 key={c.name}
                 title={c.name}
-                className="w-3.5 h-3.5 rounded-full border border-black/15"
+                className="h-3 w-3 sm:h-3.5 sm:w-3.5 shrink-0 rounded-full border border-black/15"
                 style={{ backgroundColor: c.hex }}
               />
             ))}
           </div>
-          <span className="text-[11.5px] text-[#5a5f72] font-medium">
+          <span className="whitespace-nowrap text-[11px] sm:text-[11.5px] font-medium text-[#5a5f72]">
             {product.sizes.length} {product.sizes.length === 1 ? "size" : "sizes"}
           </span>
         </div>
 
-        {/* Price Row matching YesFashionsBD */}
-        <div className="flex items-baseline flex-wrap gap-x-2 gap-y-1 tabular-nums">
-          <b className="text-[17px] font-bold text-[#181b29]">{formatBDT(product.price)}</b>
-          {product.originalPrice && product.originalPrice > product.price && (
-            <s className="text-[13px] text-[#5a5f72]">{formatBDT(product.originalPrice)}</s>
-          )}
-          {savings > 0 && (
-            <span className="ml-auto px-2 py-0.5 rounded-md bg-[#fff1f3] text-[#dc143c] text-[11px] font-bold">
-              Save {formatBDT(savings)}
-            </span>
+        <div className="flex flex-wrap items-baseline gap-x-1.5 gap-y-1 sm:gap-x-2 tabular-nums">
+          <b className="text-[15px] sm:text-[17px] font-bold text-[#181b29]">{formatBDT(product.price)}</b>
+          {savings > 0 && product.originalPrice && (
+            <>
+              <s className="text-[11.5px] sm:text-[13px] text-[#5a5f72]">{formatBDT(product.originalPrice)}</s>
+              <span className="rounded-md bg-[#fff1f3] px-1.5 py-0.5 sm:ml-auto sm:px-2 text-[10.5px] sm:text-[11px] font-bold text-[#dc143c]">
+                Save {formatBDT(savings)}
+              </span>
+            </>
           )}
         </div>
 
-        {/* Actions: Quick Add & View Details */}
-        <div className="mt-auto pt-1 grid grid-cols-1 gap-2">
-          <button
-            type="button"
-            onClick={handleQuickAdd}
-            className={`w-full min-h-[38px] px-3 rounded-[10px] text-[13.5px] font-bold inline-flex items-center justify-center gap-1.5 transition-colors cursor-pointer ${
-              added
-                ? "bg-[#181b29] text-white"
-                : "bg-[#dc143c] hover:bg-[#b81031] text-white"
-            }`}
-          >
-            {added ? (
-              <>
-                <Check className="w-4 h-4" />
-                <span>Added to Bag</span>
-              </>
-            ) : (
-              <>
-                <ShoppingBag className="w-4 h-4" />
-                <span>Add to Cart</span>
-              </>
-            )}
-          </button>
-        </div>
+        <button
+          type="button"
+          onClick={handleQuickAdd}
+          aria-label={`Add ${product.title} to cart`}
+          className={`mt-auto inline-flex min-h-[40px] w-full items-center justify-center gap-1.5 whitespace-nowrap rounded-[10px] px-2 text-[12.5px] sm:text-[13.5px] font-bold text-white transition-colors cursor-pointer ${
+            added ? "bg-[#181b29]" : "bg-[#dc143c] hover:bg-[#b81031]"
+          }`}
+        >
+          {added ? <Check className="h-4 w-4 shrink-0" /> : <ShoppingBag className="h-4 w-4 shrink-0" />}
+          <span>{added ? "Added" : "Add to Cart"}</span>
+        </button>
       </div>
     </article>
   );

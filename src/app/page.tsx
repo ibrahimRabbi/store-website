@@ -17,62 +17,106 @@ const MARQUEE_ITEMS = [
   "CASH ON DELIVERY ACROSS BANGLADESH",
 ];
 
+const PROMISES = [
+  { icon: Truck, title: "Fast Delivery", text: "Delivery across all 64 districts of Bangladesh in 2–5 business days." },
+  { icon: ShieldCheck, title: "Safe Payment", text: "Cash on Delivery, bKash & Card options — choose whichever suits you." },
+  { icon: Headphones, title: "24/7 Online Support", text: "Reach our Dhaka showroom team anytime for sizing or order help." },
+  { icon: RefreshCw, title: "Easy Returns", text: "Simple size exchange and hassle-free return within 2 days of delivery." },
+];
+
+const SECTION = "mx-auto w-full max-w-[1400px] px-3 pt-9 sm:px-6 sm:pt-12 lg:px-8 lg:pt-14";
+const HEADING =
+  "font-[family-name:var(--font-poppins)] text-xl font-bold tracking-tight text-[#181b29] sm:text-2xl lg:text-[28px]";
+
+function ProductSection({
+  title,
+  text,
+  linkLabel,
+  products,
+}: {
+  title: string;
+  text: string;
+  linkLabel: string;
+  products: typeof PRODUCTS;
+}) {
+  return (
+    <section className={SECTION}>
+      <div className="mb-4 grid grid-cols-[1fr_auto] items-center gap-x-3 gap-y-1 sm:mb-6">
+        <h2 className={`${HEADING} min-w-0`}>{title}</h2>
+        <Link
+          href="/products"
+          aria-label={linkLabel}
+          className="py-1 text-[13px] font-semibold text-[#dc143c] underline-offset-4 hover:underline sm:row-span-2 sm:self-end sm:text-[14px]"
+        >
+          <span className="sm:hidden">View all</span>
+          <span className="hidden sm:inline">{linkLabel} →</span>
+        </Link>
+        <p className="col-span-2 max-w-[660px] text-[13px] text-[#5a5f72] sm:col-span-1 sm:text-[14.5px]">{text}</p>
+      </div>
+
+      {/* Tablets show 6 items so the 3-column grid has no half-empty row */}
+      <div className="grid grid-cols-2 gap-2.5 *:min-w-0 sm:gap-4 md:grid-cols-3 md:max-lg:[&>*:nth-child(n+7)]:hidden lg:grid-cols-4 lg:gap-5">
+        {products.map((product) => (
+          <ProductCard key={product.id} product={product} />
+        ))}
+      </div>
+    </section>
+  );
+}
+
 export default function HomePage() {
   const featuredProducts = PRODUCTS.filter((p) => p.isFeatured).slice(0, 8);
   const topSellingProducts = PRODUCTS.filter((p) => p.isTopSelling).slice(0, 8);
 
   return (
-    <div className="pb-14">
-      {/* 1. Hero Slideshow */}
+    <div className="w-full overflow-x-clip pb-10 sm:pb-14">
       <HeroSlider />
 
-      {/* 2. Announcement Marquee Strip matching YesFashionsBD */}
-      <div className="bg-[#181b29] text-white border-y border-white/10 overflow-hidden py-3">
-        <div className="animate-yf-marquee items-center gap-8">
+      {/* Marquee: spacing is on each item so the loop joins without a jump */}
+      <div className="overflow-hidden border-y border-white/10 bg-[#181b29] py-2.5 text-white sm:py-3">
+        <div className="animate-yf-marquee items-center">
           {[...MARQUEE_ITEMS, ...MARQUEE_ITEMS].map((item, idx) => (
             <span
               key={`${item}-${idx}`}
-              className="inline-flex items-center gap-3 text-[12.5px] sm:text-[13px] font-bold tracking-[0.08em] uppercase whitespace-nowrap"
+              aria-hidden={idx >= MARQUEE_ITEMS.length}
+              className="inline-flex items-center gap-2 whitespace-nowrap pr-5 text-[11px] font-bold uppercase tracking-[0.08em] sm:gap-3 sm:pr-8 sm:text-[13px]"
             >
-              <Sparkles className="w-3.5 h-3.5 text-[#dc143c]" />
-              <span>{item}</span>
+              <Sparkles className="h-3.5 w-3.5 shrink-0 text-[#dc143c]" />
+              {item}
             </span>
           ))}
         </div>
       </div>
 
-      {/* 3. Shop by Category */}
       <CategoryCarousel />
-
-      {/* 4. Discover Our Latest Collection (with live category pills) */}
       <LatestShowcase />
 
-      {/* 5. Become a Reseller / Dropshipping Banner (matching YesFashionsBD Section 5) */}
-      <section className="max-w-[1400px] mx-auto px-4 sm:px-6 pt-14">
-        <div className="rounded-3xl bg-gradient-to-r from-[#181b29] via-[#2b1321] to-[#dc143c] text-white p-7 sm:p-10 lg:p-12 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 shadow-lg">
+      {/* Reseller banner */}
+      <section className={SECTION}>
+        <div className="flex flex-col items-center justify-between gap-5 rounded-2xl bg-gradient-to-br text-center md:text-left md:items-start lg:bg-gradient-to-r from-[#181b29] via-[#2b1321] to-[#dc143c] px-4 py-6 text-white shadow-lg sm:rounded-3xl sm:p-8 lg:flex-row lg:items-center lg:p-12">
           <div className="max-w-[680px] space-y-2.5">
-            <span className="inline-block px-3 py-1 rounded-full bg-white/15 text-[12px] font-bold uppercase tracking-wider">
+            <span className="inline-block rounded-full bg-white/15 px-3 py-1 text-[10.5px] font-bold uppercase tracking-wider sm:text-[12px]">
               Exclusive Dropshipping Program • Free to Join
             </span>
-            <h2 className="font-[family-name:var(--font-poppins)] text-[24px] sm:text-[32px] font-bold leading-tight">
+            <h2 className="font-[family-name:var(--font-poppins)] text-xl font-bold leading-tight sm:text-[28px] lg:text-[32px]">
               Become a Reseller — Zero Stock to Buy, Earn on Every Order
             </h2>
-            <p className="text-[14.5px] sm:text-[15.5px] text-white/85">
+            <p className="text-[13.5px] text-white/85 sm:text-[15.5px]">
               Share our Sharee, Punjabi, Kameez, Abaya, Shirts &amp; Polos on Facebook, WhatsApp or
               with friends. We pack and deliver nationwide — you earn commission on every sale.
             </p>
           </div>
-          <div className="flex flex-wrap items-center gap-3 shrink-0">
+          <div className="flex w-full flex-col gap-2.5 sm:max-w-[320px] md:w-auto md:max-w-none md:flex-row lg:shrink-0 lg:flex-col xl:flex-row">
             <Link
               href="/reseller"
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white text-[#181b29] hover:bg-[#fff1f3] hover:text-[#dc143c] text-[14.5px] font-bold transition-colors"
+              className="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-6 py-3.5 text-[14.5px] font-bold text-[#181b29] transition-colors hover:bg-[#fff1f3] hover:text-[#dc143c]"
             >
-              <span>Join Dropshipping Now</span>
-              <ArrowRight className="w-4 h-4" />
+              Join Dropshipping Now
+              <ArrowRight className="h-4 w-4 shrink-0" />
             </Link>
             <Link
               href="/products"
-              className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl border border-white/40 bg-white/10 hover:bg-white/20 text-white text-[14.5px] font-bold transition-colors"
+              className="inline-flex items-center justify-center rounded-xl border border-white/40 bg-white/10 px-6 py-3.5 text-[14.5px] font-bold text-white transition-colors hover:bg-white/20"
             >
               Explore Catalog
             </Link>
@@ -80,116 +124,50 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 6. Featured Products */}
-      <section className="max-w-[1400px] mx-auto px-4 sm:px-6 pt-14">
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
-          <div>
-            <h2 className="font-[family-name:var(--font-poppins)] text-[22px] sm:text-[28px] font-bold tracking-tight text-[#181b29]">
-              Featured Products
-            </h2>
-            <p className="text-[14.5px] text-[#5a5f72] mt-1 max-w-[660px]">
-              Explore premium-quality Sharee, Punjabi, Kameez, Abaya, Shirts, and more—crafted for
-              everyday confidence at honest prices.
-            </p>
-          </div>
-          <Link
-            href="/products"
-            className="text-[14px] font-semibold text-[#dc143c] hover:underline underline-offset-4 shrink-0"
-          >
-            See all featured →
-          </Link>
-        </div>
+      <ProductSection
+        title="Featured Products"
+        text="Explore premium-quality Sharee, Punjabi, Kameez, Abaya, Shirts, and more—crafted for everyday confidence at honest prices."
+        linkLabel="See all featured"
+        products={featuredProducts}
+      />
 
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4 lg:gap-5">
-          {featuredProducts.map((product) => (
-            <ProductCard key={product.id} product={product} />
-          ))}
-        </div>
-      </section>
+      <ProductSection
+        title="Top Selling Products"
+        text="Our best-selling clothing pieces loved by thousands of customers across Bangladesh."
+        linkLabel="Shop best sellers"
+        products={topSellingProducts}
+      />
 
-      {/* 7. Top Selling Products */}
-      <section className="max-w-[1400px] mx-auto px-4 sm:px-6 pt-14">
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-6">
-          <div>
-            <h2 className="font-[family-name:var(--font-poppins)] text-[22px] sm:text-[28px] font-bold tracking-tight text-[#181b29]">
-              Top Selling Products
-            </h2>
-            <p className="text-[14.5px] text-[#5a5f72] mt-1 max-w-[660px]">
-              Our best-selling clothing pieces loved by thousands of customers across Bangladesh.
-            </p>
-          </div>
-          <Link
-            href="/products"
-            className="text-[14px] font-semibold text-[#dc143c] hover:underline underline-offset-4 shrink-0"
-          >
-            Shop best sellers →
-          </Link>
-        </div>
-
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4 lg:gap-5">
-          {topSellingProducts.map((product) => (
-            <ProductCard key={product.id} product={product} />
-          ))}
-        </div>
-      </section>
-
-      {/* 8. Our Promise & Why Choose YesFashionsBD? */}
-      <section className="max-w-[1400px] mx-auto px-4 sm:px-6 pt-14">
-        <div className="rounded-3xl bg-[#f8f9fb] border border-[#e7e9ef] p-6 sm:p-10">
-          <div className="max-w-[760px] mb-8">
-            <span className="inline-block px-3 py-1 rounded-full bg-[#fff1f3] text-[#dc143c] text-[12px] font-bold uppercase tracking-wider mb-2">
+      {/* Why choose us */}
+      <section className={SECTION}>
+        <div className="rounded-2xl border border-[#e7e9ef] bg-[#f8f9fb] p-4 sm:rounded-3xl sm:p-8 lg:p-10">
+          <div className="mx-auto mb-5 max-w-[760px] text-center sm:mb-8 lg:mx-0 lg:text-left">
+            <span className="mb-2 inline-block rounded-full bg-[#fff1f3] px-3 py-1 text-[12px] font-bold uppercase tracking-wider text-[#dc143c]">
               Our Promise
             </span>
-            <h2 className="font-[family-name:var(--font-poppins)] text-[22px] sm:text-[28px] font-bold text-[#181b29]">
-              Why Choose YesFashionsBD?
-            </h2>
-            <p className="text-[14.5px] text-[#5a5f72] mt-2 leading-relaxed">
+            <h2 className={HEADING}>Why Choose Banglar alo Shop?</h2>
+            <p className="mt-2 text-[13.5px] leading-relaxed text-[#5a5f72] sm:text-[14.5px]">
               We don&apos;t just sell clothing—we deliver confidence, fabric quality, and honest
               value. Every Sharee, Punjabi, Kameez, Abaya, Formal Pant, and Polo reflects our
               commitment to Bangladeshi craftsmanship.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            <div className="p-5 rounded-2xl bg-white border border-[#e7e9ef]">
-              <span className="w-11 h-11 rounded-xl bg-[#fff1f3] text-[#dc143c] grid place-items-center mb-3.5">
-                <Truck className="w-5 h-5" />
-              </span>
-              <h3 className="text-[16px] font-bold text-[#181b29]">Fast Delivery</h3>
-              <p className="text-[13.5px] text-[#5a5f72] mt-1">
-                Delivery across all 64 districts of Bangladesh in 2–5 business days.
-              </p>
-            </div>
-
-            <div className="p-5 rounded-2xl bg-white border border-[#e7e9ef]">
-              <span className="w-11 h-11 rounded-xl bg-[#fff1f3] text-[#dc143c] grid place-items-center mb-3.5">
-                <ShieldCheck className="w-5 h-5" />
-              </span>
-              <h3 className="text-[16px] font-bold text-[#181b29]">Safe Payment</h3>
-              <p className="text-[13.5px] text-[#5a5f72] mt-1">
-                Cash on Delivery, bKash &amp; Card options — choose whichever suits you.
-              </p>
-            </div>
-
-            <div className="p-5 rounded-2xl bg-white border border-[#e7e9ef]">
-              <span className="w-11 h-11 rounded-xl bg-[#fff1f3] text-[#dc143c] grid place-items-center mb-3.5">
-                <Headphones className="w-5 h-5" />
-              </span>
-              <h3 className="text-[16px] font-bold text-[#181b29]">24/7 Online Support</h3>
-              <p className="text-[13.5px] text-[#5a5f72] mt-1">
-                Reach our Dhaka showroom team anytime for sizing or order help.
-              </p>
-            </div>
-
-            <div className="p-5 rounded-2xl bg-white border border-[#e7e9ef]">
-              <span className="w-11 h-11 rounded-xl bg-[#fff1f3] text-[#dc143c] grid place-items-center mb-3.5">
-                <RefreshCw className="w-5 h-5" />
-              </span>
-              <h3 className="text-[16px] font-bold text-[#181b29]">Easy Returns</h3>
-              <p className="text-[13.5px] text-[#5a5f72] mt-1">
-                Simple size exchange and hassle-free return within 2 days of delivery.
-              </p>
-            </div>
+          <div className="grid grid-cols-2 gap-2.5 sm:gap-4 lg:grid-cols-4">
+            {PROMISES.map(({ icon: Icon, title, text }) => (
+              <div
+                key={title}
+                className="min-w-0 rounded-2xl border border-[#e7e9ef] bg-white p-3 text-center sm:p-5 lg:text-left"
+              >
+                <span className="mx-auto mb-2.5 grid h-10 w-10 place-items-center rounded-xl bg-[#fff1f3] text-[#dc143c] sm:mb-3.5 sm:h-11 sm:w-11 lg:mx-0">
+                  <Icon className="h-5 w-5" />
+                </span>
+                <div className="min-w-0">
+                  <h3 className="text-[13.5px] font-bold leading-snug text-[#181b29] sm:text-[16px]">{title}</h3>
+                  <p className="mt-1 text-[12px] leading-relaxed text-[#5a5f72] sm:text-[13.5px]">{text}</p>
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </section>

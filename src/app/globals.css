@@ -47,6 +47,11 @@ body {
   }
 }
 
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .animate-yf-marquee { animation: none; }
+}
+
 .animate-yf-marquee {
   display: flex;
   width: max-content;
